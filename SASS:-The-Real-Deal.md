@@ -214,7 +214,7 @@ logo {
     @extend %align-center; //it's inheriting the above values for display and align:items
 }
 ```
-* Furthermore, you can actually use math operators like multiplication, addition, subtraction and division in scss. In the Code below I use it to extend the animation of a button:
+* Furthermore, you can actually use math operators like multiplication, addition, subtraction and division in scss. In the code below I use it to extend the animation of a button:
 ``` scss
     &--btn:hover:after {
       width: 100% * 4; //makes the animation extend way farther, past the border of the button
