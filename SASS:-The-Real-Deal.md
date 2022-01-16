@@ -199,4 +199,4 @@ $blue: #2541b2;
 ```
 ## Supporting Videos
 * These are just some videos I found that are helpful, click on the images to go directly to the videos!
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+[![IntelliJ and SASS files compile with File watcher](https://img.youtube.com/vi/LtMgTdjWEuk/0.jpg)](https://www.youtube.com/watch?v=LtMgTdjWEuk "IntelliJ and SASS files compile with File watcher")
