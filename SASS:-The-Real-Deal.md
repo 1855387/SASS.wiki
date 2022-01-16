@@ -157,7 +157,19 @@
 ## Aspect 3: Easily Change Formatting Based on Device
 * With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is visiting your site with.
 * Such can be done by defining the resolutions in a sub file like here:
-![image](https://user-images.githubusercontent.com/72889453/149645832-b4114519-26ec-4884-b9c4-f63707b37651.png)
+``` scss
+@mixin tablet {
+  @media screen and (max-width: 768px) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media screen and (max-width: 280px) {
+    @content;
+  }
+}
+```
 * Then you can use @include to reference these resolutions and change the css/formatting based on the device like here:
 ``` scss
     &--left h1 {
