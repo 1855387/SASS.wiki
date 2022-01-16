@@ -140,7 +140,7 @@ $blue: #2541b2;
   }
 }
 ```
-* You can see how this code works in tandem with the Hero section of the HTML, the tags in html are associated with every definition of styling above:
+* You can see how this code works in tandem with the Hero section of the HTML, the class definitions are associated with every definition of styling coded above:
 ``` html
 <!-- Hero Section -->
 <div class="hero"> // each of the classes here correspond to what's defined above in the scss
@@ -161,7 +161,7 @@ $blue: #2541b2;
 </div>
 ```
 ## Aspect 3: Easily Change Formatting Based on Device
-* With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is visiting your site with.
+* With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is using.
 * Such can be done by defining the resolutions in a sub file like here:
 ``` scss
 @mixin tablet {
