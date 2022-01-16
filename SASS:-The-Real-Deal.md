@@ -1,11 +1,11 @@
 # Features / Functionality
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
-## Aspect 5
+## Aspect 1:
 * When making SCSS files other than your main styles.scss file (partials), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other files/partials.
 ![image](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
-## Aspect 1: Defining Colors
+## Aspect 2: Defining Colors
 * Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it. However, make sure you import the scss color file into the scss file where you are going to use it in.
 ``` scss
 $light: #f7f7f7;
@@ -25,7 +25,7 @@ $blue: #2541b2;
   z-index: 10;
   position: relative;
 ```
-## Aspect 2: Nested Styling
+## Aspect 3: Nested Styling
 * Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition.
 * Implementation shown here with the Hero section in my scss:
 ``` scss
@@ -160,7 +160,7 @@ $blue: #2541b2;
     </div>
 </div>
 ```
-## Aspect 3: Easily Change Formatting Based on Device
+## Aspect 4: Easily Change Formatting Based on Device
 * With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is using.
 * Such can be done by defining the resolutions in a sub file like here:
 ``` scss
@@ -197,7 +197,7 @@ $blue: #2541b2;
     }
 
 ```
-## Aspect 4 Extending, Inheritance, and Calculations
+## Aspect 5: Extending, Inheritance, and Calculations
 * In scss, you can also use @extend if you want certain classes to inherit attributes from previously defined classes, sort of similar to nesting inheritance (where the classes nested within inherit the attributes from outermost classes). An example is shown below:
 ``` scss
 %align-center {
@@ -211,7 +211,7 @@ $blue: #2541b2;
     text-decoration: none;
     font-size: 2rem;
     margin-left: 24px;
-    @extend %align-center; //it's inheriting the above values of display and aign:items
+    @extend %align-center; //it's inheriting the above values for display and align:items
   }
 ```
 * Furthermore, you can actually use math operators like multiplication, addition, subtraction and division in scss. In the Code below I use it to extend the animation of a button:
@@ -220,6 +220,7 @@ $blue: #2541b2;
       width: 100% * 4; //makes the animation extend way farther, past the border of the button
     }
 ```
+
 
 ## Supporting Videos
 * These are just some videos I found that are helpful, click on the images to go directly to the videos!
