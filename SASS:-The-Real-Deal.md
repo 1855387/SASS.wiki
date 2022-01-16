@@ -2,7 +2,7 @@
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
 ## Important Disclaimer
-* When making SCSS files other than your main styles.scss file (sort of like sub classes but not really classes so "sub files"), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other "subfiles".
+* When making SCSS files other than your main styles.scss file (sort of like sub classes but not really classes so "sub files"), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other "sub files".
 ![image](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
 ## Aspect 1: Defining Colors
