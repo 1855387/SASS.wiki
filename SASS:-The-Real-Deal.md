@@ -3,4 +3,4 @@
 
 ## Aspect 1: Defining Colors
 * Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it.
-![image](https://user-images.githubusercontent.com/72889453/149645102-5da29747-de6b-4687-9718-0aecea7f7e0e.png)
+![image](https://user-images.githubusercontent.com/72889453/149645107-b026f93e-aedd-4e8d-bcf2-0e79e7b117df.png)
