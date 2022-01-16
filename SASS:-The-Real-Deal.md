@@ -1,8 +1,8 @@
 # Features / Functionality
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
-## Aspect 1:
-* When making SCSS files other than your main styles.scss file (partials), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other files/partials.
+## Aspect 1: Partials
+* Sass naturally transpiles all the .scss files directly. However, when you want to import a file, you do not need the file to be transpiled directly. Sass has a mechanism for this: If you start the filename with an underscore, Sass will not transpile it. Files named this way are called partials in Sass. They allow you to work in a much more organized space and are shown below:
 ![image](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
 ## Aspect 2: Defining Colors
