@@ -20,4 +20,4 @@ sass styles.scss:styles.css --watch
 * With the file watchers plugin, you will now be met with this message at the top of your scss file. Make sure to press yes.
 ![image](https://user-images.githubusercontent.com/72889453/149644529-33be63b7-784b-4cf5-a754-783f8db792f6.png)
 * Afterwards, your files should look something like this:
-![image](https://user-images.githubusercontent.com/72889453/149644541-b458f8d3-b8dd-4834-b68c-56c7a29c2af9.png)
+![image](https://user-images.githubusercontent.com/72889453/149644561-e4e1080c-b5c1-4c2d-9219-67709e68c47f.png)
