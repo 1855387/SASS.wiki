@@ -14,4 +14,6 @@ npm install -g sass
 ```
 sass styles.scss:styles.css --watch
 ```
-
+## Required Plugins
+* You will need the SASS and File Watchers Plugins. To download them, press Ctrl + Alt + S and access the plugin page by searching for it like this:
+![image](https://user-images.githubusercontent.com/72889453/149644430-22757673-f31e-4d31-bc86-bc384fbf3a09.png)
