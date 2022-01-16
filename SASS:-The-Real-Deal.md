@@ -154,4 +154,28 @@
     </div>
 </div>
 ```
-## Aspect 3 It can adapt the frontend to change based on which device is viewing the page more easily
+## Aspect 3: Easily Change Formatting Based on Device
+* With the power of scss, you can more easily than ever change the formatting of your site based on which device a person is visiting your site with.
+* Such can be done by defining the resolutions in a sub file like here:
+![image](https://user-images.githubusercontent.com/72889453/149645832-b4114519-26ec-4884-b9c4-f63707b37651.png)
+* Then you can use @include to reference these resolutions and change the css/formatting based on the device like here:
+```
+    &--left h1 {
+      font-size: 4rem;
+      color: $lime;
+
+      @include mobile { // in this case the font size changes because it's mobile
+        font-size: 1.5rem;
+      }
+    }
+
+    &--left h2 {
+      font-size: 4rem;
+      color: $dark;
+
+      @include mobile {
+        font-size: 2rem;
+      }
+    }
+
+```
