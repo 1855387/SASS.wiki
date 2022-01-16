@@ -3,6 +3,8 @@
 
 ## Important Disclaimer
 * When making SCSS subclasses make sure you begin the file name with an underscore, as it makes sure that the file watcher doesn't compile those. You only want it to be compiling your main styles.scss file where you would've imported your other subclasses.
+* It will look like this:
+![image](https://user-images.githubusercontent.com/72889453/149645356-bf3ae77d-4a1a-4bdb-87fc-faa993de3af0.png)
 
 ## Aspect 1: Defining Colors
 * Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it. However, make sure you import the scss color file into the scss file where you are going to use it in.
