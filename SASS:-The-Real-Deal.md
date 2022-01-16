@@ -22,7 +22,7 @@
 ## Aspect 2: Nested Styling
 * Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition.
 *Implementation shown here with the Hero section in my scss:
-```
+``` scss
 .hero {
   background-color: $light; // see how the rest of the code is indented within .hero
 
@@ -135,7 +135,7 @@
 }
 ```
 * You can see how this code works in tandem with the Hero section of the HTML, the tags in html are associated with every definition of styling above:
-```
+``` html
 <!-- Hero Section -->
 <div class="hero"> // each of the classes here correspond to what's defined above in the scss
     <div class="hero__container">
@@ -159,7 +159,7 @@
 * Such can be done by defining the resolutions in a sub file like here:
 ![image](https://user-images.githubusercontent.com/72889453/149645832-b4114519-26ec-4884-b9c4-f63707b37651.png)
 * Then you can use @include to reference these resolutions and change the css/formatting based on the device like here:
-```
+``` scss
     &--left h1 {
       font-size: 4rem;
       color: $lime;
