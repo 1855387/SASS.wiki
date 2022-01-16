@@ -2,7 +2,7 @@
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
 ## Aspect 1: Defining Colors
-* Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it.
+* Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it. However, make sure you import the scss color file into the scss file where you are going to use it in.
 ![image](https://user-images.githubusercontent.com/72889453/149645107-b026f93e-aedd-4e8d-bcf2-0e79e7b117df.png)
 * Example shown here:
 ```
@@ -15,3 +15,4 @@
   z-index: 10;
   position: relative;
 ```
+## Aspect 2: 
