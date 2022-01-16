@@ -20,11 +20,11 @@
   position: relative;
 ```
 ## Aspect 2: Nested Styling
-* Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting animations etc within that definition of the color.
+* Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition of the color.
 *Implementation shown here with the Hero section in my scss:
 ```
 .hero {
-  background-color: $light;
+  background-color: $light; // see how the rest of the code is indented within .hero
 
   &__container {
     display: grid;
@@ -39,7 +39,7 @@
     padding-right: 24px;
     padding-left: 24px;
 
-    @include tablet {
+    @include tablet { // these will be explained next
       grid-template-columns: 1fr;
       height: 100%;
     }
