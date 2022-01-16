@@ -20,7 +20,7 @@
   position: relative;
 ```
 ## Aspect 2: Nested Styling
-* Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition of the color.
+* Another unique aspect about scss is that you can actually nest styles, so if you want an aspect like let's say color to apply to everything you are working on for that portion of the html, you can actually nest the rest of the formatting, animations, etc within that definition.
 *Implementation shown here with the Hero section in my scss:
 ```
 .hero {
@@ -133,4 +133,24 @@
     }
   }
 }
+```
+* You can see how this code works in tandem with the Hero section of the HTML, the tags in html are associated with every definition of styling above:
+```
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero__container">
+        <div class="hero__container--left">
+            <h1>College Apps Are Coming!</h1>
+            <h2>Be Prepared</h2>
+            <p>Sign up now to join the list.</p>
+            <button class="hero__container--btn"><a href="#">Sign Up</a></button>
+        </div>
+        <div class="hero__container--right">
+            <img
+                    src="images/img-2.svg"
+                    class="hero__container--img"
+            />
+        </div>
+    </div>
+</div>
 ```
