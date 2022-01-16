@@ -1,7 +1,7 @@
 # Features / Functionality
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
-## Important Disclaimer
+## Aspect 5
 * When making SCSS files other than your main styles.scss file (partials), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other files/partials.
 ![image](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
@@ -197,6 +197,30 @@ $blue: #2541b2;
     }
 
 ```
+## Aspect 4 Extending, Inheritance, and Calculations
+* In scss, you can also use @extend if you want certain classes to inherit attributes from previously defined classes, sort of similar to nesting inheritance (where the classes nested within inherit the attributes from outermost classes). An example is shown below:
+``` scss
+%align-center {
+  display: flex;
+  align-items: center;
+}
+
+  &__logo {
+    color: $dark;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 2rem;
+    margin-left: 24px;
+    @extend %align-center; //it's inheriting 
+  }
+```
+* Furthermore, you can actually use math operators like multiplication, addition, subtraction and division in scss. In the Code below I use it to extend the animation of a button:
+``` scss
+    &--btn:hover:after {
+      width: 100% * 4; //makes the animation extend way farther, past the border of the button
+    }
+```
+
 ## Supporting Videos
 * These are just some videos I found that are helpful, click on the images to go directly to the videos!
 [![IntelliJ and SASS files compile with File watcher](https://img.youtube.com/vi/LtMgTdjWEuk/0.jpg)](https://www.youtube.com/watch?v=LtMgTdjWEuk "IntelliJ and SASS files compile with File watcher")
