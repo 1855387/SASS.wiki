@@ -197,3 +197,6 @@ $blue: #2541b2;
     }
 
 ```
+## Supporting Videos
+* These are just some videos I found that are helpful, click on the images to go directly to the videos!
+[![IntelliJ and SASS files compile with File watcher](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=LtMgTdjWEuk "Video Title")
