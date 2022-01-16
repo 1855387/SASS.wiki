@@ -17,7 +17,7 @@ sass styles.scss:styles.css --watch
 ![image](https://user-images.githubusercontent.com/72889453/149644645-20580741-9620-4c74-a8bd-81b82ad96559.png)
 * With the file watchers plugin, you will now be met with this message at the top of your scss file. Make sure to press yes.
 ![image](https://user-images.githubusercontent.com/72889453/149644529-33be63b7-784b-4cf5-a754-783f8db792f6.png)
-* You will then probably be greeted with this window/ if not go to file watchers to create a new file watchers. The settings should look as follows, make sure you enable it afterwards by clicking on the checkmark:
+* You will then probably be greeted with this window/ if not go to file watchers to create a new file watcher. The settings should look as follows, make sure you enable it afterwards by clicking on the checkbox:
 ![image](https://user-images.githubusercontent.com/72889453/149644894-6343b09a-8625-47bd-b3e5-e3d912ca0aee.png)
 * Afterwards, underneath your scss file you should have a styles.css file and a styles.css.map file like this:
 ![image](https://user-images.githubusercontent.com/72889453/149644561-e4e1080c-b5c1-4c2d-9219-67709e68c47f.png)
