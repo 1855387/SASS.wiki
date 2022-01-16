@@ -16,7 +16,7 @@ sass styles.scss:styles.css --watch
 ```
 ## Required Plugins
 * You will need the SASS and File Watchers Plugins. To download them, press Ctrl + Alt + S and access the plugin page by searching for it like this:
-![image](https://user-images.githubusercontent.com/72889453/149644512-60912bab-d468-4343-9629-25fed5847e6e.png)
+![image](https://user-images.githubusercontent.com/72889453/149644633-ac5c215e-05cc-4a7d-9a26-27d5f94f51ff.png)
 * With the file watchers plugin, you will now be met with this message at the top of your scss file. Make sure to press yes.
 ![image](https://user-images.githubusercontent.com/72889453/149644529-33be63b7-784b-4cf5-a754-783f8db792f6.png)
 * Afterwards, underneath your scss file you should have a styles.css file and a styles.css.map file like this:
