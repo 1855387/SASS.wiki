@@ -5,7 +5,7 @@
 * Sass naturally transpiles all the .scss files directly. However, when you want to import a file, you do not need the file to be transpiled directly. Sass has a mechanism for this: If you start the filename with an underscore, Sass will not transpile it. Files named this way are called partials in Sass and they allow you to work in a much more organized space.
 ![dwankawkldnalwdlkwandklawjdklajdlkwajdlajwldjalwd](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
-## Aspect 2: Defining Colors
+## Aspect 2: Defining Colors/ Variables
 * Rather than retyping the hexadecimal values of each color every single time, you can define all of the ones you want to use in a scss file and then just reference them with $[color] when you want to use it. However, make sure you import the scss color file into the scss file where you are going to use it in.
 ``` scss
 $light: #f7f7f7;
