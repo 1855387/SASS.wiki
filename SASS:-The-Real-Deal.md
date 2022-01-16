@@ -137,7 +137,7 @@
 * You can see how this code works in tandem with the Hero section of the HTML, the tags in html are associated with every definition of styling above:
 ```
 <!-- Hero Section -->
-<div class="hero"> // each of the classes here correspond to what's defined above in the scsss
+<div class="hero"> // each of the classes here correspond to what's defined above in the scss
     <div class="hero__container">
         <div class="hero__container--left">
             <h1>College Apps Are Coming!</h1>
@@ -154,4 +154,4 @@
     </div>
 </div>
 ```
-* Aspect 3
+## Aspect 3 It can adapt the frontend to change based on which device is viewing the page more easily
