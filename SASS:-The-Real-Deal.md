@@ -2,7 +2,7 @@
 * As you all know, the great thing about scss is that it writes the css for you, making it much less tedious. However, there are many aspects as to why it actually simplifies the process.
 
 ## Important Disclaimer
-* When making SCSS files other than your main styles.scss file (I'll refer to the other files as "sub files"), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other "sub files".
+* When making SCSS files other than your main styles.scss file (partials), make sure you begin the file name with an underscore so that the file watcher doesn't compile it. You will usually only want file watcher to be compiling your main styles.scss file where you would've imported your other files/partials.
 ![image](https://user-images.githubusercontent.com/72889453/149645411-25d66017-4dd9-4fa5-8728-2f92cc38eac9.png)
 
 ## Aspect 1: Defining Colors
@@ -200,3 +200,4 @@ $blue: #2541b2;
 ## Supporting Videos
 * These are just some videos I found that are helpful, click on the images to go directly to the videos!
 [![IntelliJ and SASS files compile with File watcher](https://img.youtube.com/vi/LtMgTdjWEuk/0.jpg)](https://www.youtube.com/watch?v=LtMgTdjWEuk "IntelliJ and SASS files compile with File watcher")
+[![Learn Sass In 20 Minutes | Sass Crash Course](https://img.youtube.com/vi/Zz6eOVaaelI/0.jpg)](https://www.youtube.com/watch?v=Zz6eOVaaelI "Learn Sass In 20 Minutes | Sass Crash Course")
