@@ -198,5 +198,5 @@ $blue: #2541b2;
 
 ```
 ## Supporting Videos
-* These are just some videos I found that are helpful, click on the images to go directly to the videos (because you can't embed Youtube videos onto wiki pages... sadge)!
+* These are just some videos I found that are helpful, click on the images to go directly to the videos (because you can't embed Youtube videos onto wiki pages)!
 [![IntelliJ and SASS files compile with File watcher](https://img.youtube.com/vi/LtMgTdjWEuk/0.jpg)](https://www.youtube.com/watch?v=LtMgTdjWEuk "IntelliJ and SASS files compile with File watcher")
