@@ -10,4 +10,8 @@ npm
 ```
 npm install -g sass
 ```
-
+* Once finished, you will want to go to the corresponding folder where your styles.scss is stored and run this line of code for it 
+```
+sass styles.scss:styles.css --watch
+```
+* 
