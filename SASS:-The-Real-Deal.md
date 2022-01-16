@@ -11,7 +11,7 @@
 * Example shown here:
 ```
 .navbar {
-  background: $light;
+  background: $light; // see how instead of having to retype the hexadecimal, I can just reference it like this WOWOW so COOL
   height: 80px;
   display: flex;
   justify-content: space-between;
