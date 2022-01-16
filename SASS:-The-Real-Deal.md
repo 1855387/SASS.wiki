@@ -211,7 +211,7 @@ $blue: #2541b2;
     text-decoration: none;
     font-size: 2rem;
     margin-left: 24px;
-    @extend %align-center; //it's inheriting 
+    @extend %align-center; //it's inheriting the above values of display and aign:items
   }
 ```
 * Furthermore, you can actually use math operators like multiplication, addition, subtraction and division in scss. In the Code below I use it to extend the animation of a button:
